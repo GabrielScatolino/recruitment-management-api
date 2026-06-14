@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+npm-debug.log*
+
+# IDE settings (opcional)
+.vscode/
+
+# OS files (opcional)
+.DS_Store
+Thumbs.db
