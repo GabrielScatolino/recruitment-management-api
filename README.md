@@ -130,7 +130,6 @@ This project was developed to practice:
 Developed by:
 
 - Gabriel Scatolino
-- *(Add the names of your teammates here.)*
 
 ---
 
