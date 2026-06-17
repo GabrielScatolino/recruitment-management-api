@@ -97,8 +97,6 @@ http://localhost:3000
 | PUT | `/candidatos/:id` | Update a candidate |
 | DELETE | `/candidatos/:id` | Delete a candidate |
 
-> **Note:** Candidate endpoints are currently under development.
-
 ---
 
 ##  Database
